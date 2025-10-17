@@ -1,0 +1,4 @@
+C:\Users\gulden\RiderProjects\spp_pr6\spp_pr6\obj\Debug\net8.0\spp_pr6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gulden\RiderProjects\spp_pr6\spp_pr6\obj\Debug\net8.0\spp_pr6.AssemblyInfoInputs.cache
+C:\Users\gulden\RiderProjects\spp_pr6\spp_pr6\obj\Debug\net8.0\spp_pr6.AssemblyInfo.cs
+C:\Users\gulden\RiderProjects\spp_pr6\spp_pr6\obj\Debug\net8.0\spp_pr6.csproj.CoreCompileInputs.cache
